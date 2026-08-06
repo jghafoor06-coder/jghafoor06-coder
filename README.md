@@ -2,7 +2,7 @@
 <h3 align="center">Frontend Developer | React & React Native</h3>
 
 # 💫 About Me:
-🚀 I’m currently building a React Native e-commerce application with a focus on real-world functionality<br>
+🚀 I’m currently building a React Native Food Donation application with a focus on real-world functionality<br>
 📱 I’m learning React Native CLI and strengthening my mobile app development skills<br>
 💻 I develop responsive web and mobile applications using React and modern frontend technologies<br>
 🎨 I focus on clean UI design, performance optimization, and scalable code practices<br>
