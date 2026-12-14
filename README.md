@@ -1,5 +1,5 @@
 # 💫 About Me:
-🚀 I’m currently building a React Native Food Donation application with a focus on real-world functionality<br>📱 I’m learning React Native CLI and strengthening my mobile app development skills<br>💻 I develop responsive web and mobile applications using React and modern frontend technologies<br>🎨 I focus on clean UI design, performance optimization, and scalable code practices<br>📈 I’m continuously learning and improving through hands-on projects and real-world experience<br>🏢 Currently working at Synergic Professionals Limited, gaining industry-level experience ✨
+📱 I’m learning React Native CLI and strengthening my mobile app development skills<br>💻 I develop responsive web and mobile applications using React and modern frontend technologies<br>🎨 I focus on clean UI design, performance optimization, and scalable code practices<br>📈 I’m continuously learning and improving through hands-on projects and real-world experience<br>🏢 Currently working at Synergic Professionals Limited, gaining industry-level experience ✨
 
 
 ## 🌐 Socials:
